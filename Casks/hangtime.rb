@@ -1,6 +1,6 @@
 cask "hangtime" do
-  version "1.0.3"
-  sha256 "64e54ba1e241b89748a448960508ed632ed994ab18c548eef224fd49086185d9"
+  version "1.0.4"
+  sha256 "6710f1bfc687f104ade0a1cd9e06e3f501c44670d37d10264b487ad749f4ec83"
 
   url "https://github.com/Sevi-py/hangtime/releases/download/v#{version}/Hangtime-#{version}.zip"
   name "Hangtime"
